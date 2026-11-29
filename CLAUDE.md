@@ -60,19 +60,33 @@ same; only the details differ.
    Use `gh pr create` if it works. If `gh` is not available or not signed in (common in browser
    sessions), use the session's own "create pull request" option, or tell Mary Beth exactly which
    button to click.
-4. **Give her the preview link.** Cloudflare builds a preview for every branch in a minute or two and
-   lists it as **Branch Preview URL** in its check on the pull request (`gh pr checks`, or the
-   pull request's **Checks** tab on GitHub). The address is the branch name made
-   lowercase, with anything other than letters and numbers turned into hyphens, cut to 28 characters,
-   followed by `.rea-website-404.pages.dev`. For example, branch `claude/update-liz-role` gives
-   `https://claude-update-liz-role.rea-website-404.pages.dev`. If you cannot work it out or open it,
-   tell her to open the pull request, click the **Checks** tab, choose **Cloudflare Pages**, and click
-   the Branch Preview URL there (not "Details" or "View logs", which go to Eric's Cloudflare account). Say
-   exactly which page and what to look at.
-5. **More changes** she asks for go on the same branch; the preview updates on each push.
+4. **Give her the preview link, every time, in the same reply as the push.** This is required, not
+   optional. Do not tell her to wait, and do not estimate how long it will take: the preview is
+   normally ready within about 30 seconds, and the link works as soon as it is.
+   - Work the link out from the branch name: make it lowercase, turn every character that is not a
+     letter or number into a hyphen, cut it to exactly 28 characters, and add
+     `.rea-website-404.pages.dev`. Count the 28 characters carefully. Examples:
+     `claude/update-liz-role` → `https://claude-update-liz-role.rea-website-404.pages.dev`;
+     `claude/laughing-heisenberg-8f3mr3` → `https://claude-laughing-heisenberg-8.rea-website-404.pages.dev`.
+   - If `gh pr checks` works, confirm the link against the **Branch Preview URL** it reports.
+   - End your reply with a short block like this, filled in:
+
+     > **Preview:** https://claude-update-liz-role.rea-website-404.pages.dev/about/
+     > **Look at:** the About page, "The team" section: Liz Sanders's role now shows the new title.
+     > When it looks right, say "publish it".
+
+     Link straight to the page that changed (add `/about/`, `/programs/` and so on), not just the home
+     page.
+   - If she says the link does not work, wait a minute and ask her to reload. If it still fails, tell
+     her to open the pull request, click the **Checks** tab, choose **Cloudflare Pages**, and click the
+     Branch Preview URL there (not "Details" or "View logs", which go to Eric's Cloudflare account).
+5. **More changes** she asks for go on the same branch. Give the preview block again after each push.
 6. **Publish** only when she says it looks right: `gh pr merge --squash --delete-branch` if it works;
    otherwise tell her to open the pull request on GitHub, click **Squash and merge**, then **Confirm**.
-   The live site updates within a couple of minutes.
+   Then tell her where to see the published version, linking straight to the changed page:
+   `https://rea-website-404.pages.dev/...` (after launch: `https://www.regenerativeeducationalliance.org/...`).
+   It updates within about a minute. After publishing, suggest she start a new session for her next
+   change, so it begins from the latest version of the site.
 7. If something on the live site looks wrong after a merge, fix it or undo it with a new pull request
    (`git revert`), never by rewriting history.
 
