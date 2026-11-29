@@ -12,8 +12,29 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
 ## How the site is built
 
 - `site/` is the whole website, published exactly as it is. No build step, no framework.
-- `site/index.html` holds every page. The address hash chooses the page shown (`#programs`, `#apply`,
-  `#updates`, `#about`, `#wallys`, `#donate`); each page is a `data-view` block.
+- One HTML file per page:
+
+  | Address | File |
+  |---|---|
+  | `/` | `site/index.html` |
+  | `/programs/` | `site/programs/index.html` |
+  | `/apply/` | `site/apply/index.html` |
+  | `/updates/` | `site/updates/index.html` |
+  | `/about/` | `site/about/index.html` |
+  | `/wally/` | `site/wally/index.html` (Wally's Snack Shack) |
+  | `/donate/` | `site/donate/index.html` |
+  | anything missing | `site/404.html` |
+
+- **The header, menu and footer are copied into every page.** When one of them changes, make the
+  same change in all eight HTML files (the seven pages and `404.html`) and check that they match.
+- `site/styles.css` holds all the styling for every page. Do not put new styles inside a page.
+- Each page has its own `<title>`, description and social-sharing tags in its `<head>`. If a page's
+  heading or purpose changes, update them too. A new page also needs a line in `site/sitemap.xml`
+  and a menu link if Mary Beth wants it in the menu.
+- Always use links that start with `/` (`/programs/`, `/images/photo.jpg`), never `#programs` or
+  `images/photo.jpg`, so they work from every page.
+- `site/_redirects` sends the old website's addresses (`/whats-rea/...`, `/projects/...`) to the new
+  pages. Old `#programs`-style links are handled by a small script at the bottom of the home page.
 - `site/images/` holds every image. `site/_headers` sets caching for Cloudflare.
 - `logos/` holds the REA logo files for print and social media. Not published.
 - `docs/REFERENCE.md` lists open items, every outside link and every image with its alt text.
@@ -60,7 +81,7 @@ including dark mode. Check every page you touched, not just the change.
 - Avoid claims that could expose REA to legal risk. If unsure, ask Mary Beth; she checks with
   Inquiring Systems.
 - Print materials use white backgrounds.
-- Colors and fonts come from the CSS variables at the top of `index.html` (`--green`, `--gold`, `--rust`,
+- Colors and fonts come from the CSS variables at the top of `site/styles.css` (`--green`, `--gold`, `--rust`,
   `--paper`, `--ink`; Lora for headings, Source Sans 3 for text). Do not introduce new colors or fonts.
 
 ## Content rules
@@ -69,7 +90,8 @@ including dark mode. Check every page you touched, not just the change.
   waiver. Resize before adding (longest side about 1600px, under about 250 KB; on a Mac:
   `sips -Z 1600 file.jpg`), use a lowercase hyphenated file name, and write alt text that describes
   what is in the photo.
-- **Application form:** one Google Form link is used in 5 places. If it changes, replace every copy.
+- **Application form:** one Google Form link is used in 5 places (home, programs and apply pages).
+  If it changes, replace every copy.
 - **Donations** go through Zeffy forms; links are listed in `docs/REFERENCE.md`.
 - **Outside links** open in a new tab and carry the screen reader note `(opens in a new tab)`, like the
   existing ones.
