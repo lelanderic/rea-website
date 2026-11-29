@@ -29,8 +29,9 @@ without a preview first. Do all of the git work yourself; Mary Beth never runs c
    `update-rooted-schedule`). Never commit to `main`.
 2. Make the change, check it (below), commit with a clear message, `git push -u origin <branch>`, and
    `gh pr create` with a plain-language title and description of what visitors will see.
-3. Cloudflare builds a preview for the branch at `https://<branch-name>.rea-website.pages.dev`
-   (a minute or two; `gh pr checks` shows when it is ready). Give Mary Beth that link and say exactly
+3. Cloudflare builds a preview for the branch at `https://<branch-name>.rea-website-404.pages.dev`
+   (a minute or two; `gh pr checks` shows when it is ready). Branch names with `/` or capitals are
+   shortened in the address, so keep names lowercase with hyphens. Give Mary Beth that link and say exactly
    what to look at.
 4. Make any further changes she asks for on the same branch; the preview updates on each push.
 5. When she says it looks right, publish with `gh pr merge --squash --delete-branch`. The live site
