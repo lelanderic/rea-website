@@ -44,34 +44,58 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
 Hosting is Cloudflare Pages (Eric's account), connected to this GitHub repository.
 
 GitHub protects `main`: it only changes through a pull request, so nothing reaches the live site
-without a preview first. Do all of the git work yourself; Mary Beth never runs commands.
+without a preview first. Do all of the git work yourself; Mary Beth never runs commands or edits files.
 
-1. **Start fresh.** `git switch main && git pull`, then `git switch -c <short-plain-name>` (for example
-   `update-rooted-schedule`). Never commit to `main`.
-2. Make the change, check it (below), commit with a clear message, `git push -u origin <branch>`, and
-   `gh pr create` with a plain-language title and description of what visitors will see.
-3. Cloudflare builds a preview for the branch at `https://<branch-name>.rea-website-404.pages.dev`
-   (a minute or two; `gh pr checks` shows when it is ready). Branch names with `/` or capitals are
-   shortened in the address, so keep names lowercase with hyphens. Give Mary Beth that link and say exactly
-   what to look at.
-4. Make any further changes she asks for on the same branch; the preview updates on each push.
-5. When she says it looks right, publish with `gh pr merge --squash --delete-branch`. The live site
-   updates within a couple of minutes. Then `git switch main && git pull`.
-6. If something on the live site looks wrong after a merge, fix it or undo it with a new pull request
+Mary Beth usually works in **Claude Code in the browser (claude.ai/code)**, where the session runs on a
+cloud copy of this repository and starts on its own branch. Eric works on his Mac. The routine is the
+same; only the details differ.
+
+1. **Branch.** Never commit to `main`.
+   - Browser session: stay on the branch the session gives you (it usually starts with `claude/`).
+   - On a Mac: `git switch main && git pull`, then `git switch -c <short-plain-name>`, lowercase with
+     hyphens (for example `update-rooted-schedule`).
+2. **Make the change and check it** (see "Checking a change" below), then commit with a clear message
+   and push the branch.
+3. **Open a pull request** with a plain-language title and a description of what visitors will see.
+   Use `gh pr create` if it works. If `gh` is not available or not signed in (common in browser
+   sessions), use the session's own "create pull request" option, or tell Mary Beth exactly which
+   button to click.
+4. **Give her the preview link.** Cloudflare builds a preview for every branch in a minute or two and
+   lists it as **Branch Preview URL** in its check on the pull request (`gh pr checks`, or the
+   pull request's **Checks** tab on GitHub). The address is the branch name made
+   lowercase, with anything other than letters and numbers turned into hyphens, cut to 28 characters,
+   followed by `.rea-website-404.pages.dev`. For example, branch `claude/update-liz-role` gives
+   `https://claude-update-liz-role.rea-website-404.pages.dev`. If you cannot work it out or open it,
+   tell her to open the pull request, click the **Checks** tab, choose **Cloudflare Pages**, and click
+   the Branch Preview URL there (not "Details" or "View logs", which go to Eric's Cloudflare account). Say
+   exactly which page and what to look at.
+5. **More changes** she asks for go on the same branch; the preview updates on each push.
+6. **Publish** only when she says it looks right: `gh pr merge --squash --delete-branch` if it works;
+   otherwise tell her to open the pull request on GitHub, click **Squash and merge**, then **Confirm**.
+   The live site updates within a couple of minutes.
+7. If something on the live site looks wrong after a merge, fix it or undo it with a new pull request
    (`git revert`), never by rewriting history.
 
-If anything fails in a way you do not understand (a push is rejected, a merge is blocked, sign-in to
-GitHub has expired), stop, tell Mary Beth in plain words that Eric needs to look at it, and do not try
+If anything fails in a way you do not understand (a push is rejected, a merge is blocked, GitHub
+sign-in has expired), stop, tell Mary Beth in plain words that Eric needs to look at it, and do not try
 workarounds.
+
+### Checking a change
+
+Check every page you touched, not just the change: the wording, that links start with `/`, and that
+nothing else on the page moved. When a browser is available, view it at phone width (375px) and desktop
+width, including dark mode; otherwise check the preview link yourself if you can reach it, and ask
+Mary Beth to look at it on her phone too.
 
 ### Photos from Mary Beth
 
-She may say "use the photos in my Downloads" or drop files into the conversation. Copy each one into
-`site/images/` with a lowercase hyphenated name, resize it (see Content rules), and confirm with her who
-or what is in it before writing alt text if you cannot tell.
+On a Mac she may say "use the photos in my Downloads". Copy each one into `site/images/` with a
+lowercase hyphenated name, resize it (see Content rules), and confirm with her who or what is in it
+before writing alt text if you cannot tell.
 
-Before pushing, open the page in a browser and check it at phone width (375px) and desktop width,
-including dark mode. Check every page you touched, not just the change.
+In a browser session you may not be able to save a photo she attaches as a file. Check whether the
+file actually exists in the repository before using it. If it does not, do not guess or substitute
+another image: tell her to email the photo to Eric, and carry on with the rest of the change.
 
 ## Mary Beth's style rules (always follow)
 
