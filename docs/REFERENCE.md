@@ -11,7 +11,6 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Student essay | About page, "What is regenerative agriculture? Explained by a student." | Paste the student's write-up and replace `[Student name, grade, school]`. |
 | Team role | About page, Liz Sanders shows `[Role]` | Mary Beth to confirm the title. Quotes for team members are optional and not written yet. |
 | Rooted 101 schedule | Programs page, "Schedule: Coming soon" | Update when dates are set. |
-| Page titles and descriptions | `<head>` | Set when pages are split. A default title, description and social image are already in place. |
 | Scything photos | Programs page, 2x2 grid | Mary Beth may swap in sharper pictures later. Images are `images/scything-1` to `scything-4`. Two are screenshots from video and are soft. |
 
 ## Links used on the site
@@ -31,7 +30,7 @@ All outside links open in a new tab and carry a screen reader note.
 
 ## Image table
 
-All images are already resized for the web (about 25 to 190 KB each). Keep file names, or update `index.html` if you rename them.
+All images are already resized for the web (about 25 to 190 KB each). Keep file names, or update every page that uses an image if you rename it.
 
 | File | Used on | Alt text in the page |
 |---|---|---|
@@ -54,8 +53,8 @@ Every photo of a person is cleared. Mary Beth confirms that everyone pictured ha
 
 ## Design and code notes
 
-- **Fonts:** Lora for headings, Source Sans 3 for text, loaded from Google Fonts. To host them yourself (faster, no outside request), download both and replace the one `<link>` in the head.
-- **Colors** are CSS variables at the top of the style block (`--green`, `--gold`, `--rust`, `--paper`, `--ink`). A dark mode is built in and follows the visitor's device setting.
+- **Fonts:** Lora for headings, Source Sans 3 for text, loaded from Google Fonts. To host them yourself (faster, no outside request), download both and replace the Google Fonts `<link>` in every page's head.
+- **Colors** are CSS variables at the top of `site/styles.css` (`--green`, `--gold`, `--rust`, `--paper`, `--ink`). A dark mode is built in and follows the visitor's device setting.
 - **Style rules from Mary Beth:** plain natural wording, no all-caps labels, no tag pills, no decorative arrows. Keep new headings in sentence case.
 - **Accessibility:** skip link, one h1 per page, visible focus, alt text on every image, outside links announce "(opens in a new tab)". Please run Lighthouse and a screen reader pass before launch.
 
