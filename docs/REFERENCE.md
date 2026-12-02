@@ -16,7 +16,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 
 | Link | Where it appears |
 |---|---|
-| Application form: `https://docs.google.com/forms/d/e/1FAIpQLSd1CLrE70inJYmf9Jd1HgfT0IkQ4Tnf_tJI5LchMt3x2vRIuw/viewform?usp=header` | **One application for everyone.** It appears in 5 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, Steward "Join one", and "Open the application" on the Apply page. If the form address changes, replace it everywhere (find and replace). Currently a placeholder form: Mary Beth will confirm the final one. |
+| Application form: `https://docs.google.com/forms/d/e/1FAIpQLSd1CLrE70inJYmf9Jd1HgfT0IkQ4Tnf_tJI5LchMt3x2vRIuw/viewform?usp=header` | **One application for everyone.** It appears in 4 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, and "Open the application" on the Apply page. If the form address changes, replace it everywhere (find and replace). Currently a placeholder form: Mary Beth will confirm the final one. |
 | Donate (general): `https://www.zeffy.com/en-US/donation-form/5f69ba49-511b-429a-8774-bf36b89f3a90` | Donate page, "Donate to REA" button (the header Donate button goes to the Donate page) |
 | Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page and Donate page |
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
