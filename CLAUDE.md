@@ -95,8 +95,9 @@ same; only the details differ.
    otherwise tell her to open the pull request on GitHub, click **Squash and merge**, then **Confirm**.
    Then tell her where to see the published version, linking straight to the changed page:
    `https://rea-website-404.pages.dev/...` (after launch: `https://www.regenerativeeducationalliance.org/...`).
-   It updates within about a minute. After publishing, suggest she start a new session for her next
-   change, so it begins from the latest version of the site.
+   It updates within about a minute. She can keep working in the same session: do not suggest a new
+   session. Her next request is a new change, so sync first (step 1), which restarts the branch from
+   the latest published version.
 7. If something on the live site looks wrong after a merge, fix it or undo it with a new pull request
    (`git revert`), never by rewriting history.
 
