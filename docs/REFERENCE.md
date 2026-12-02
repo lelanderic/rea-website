@@ -6,7 +6,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 
 | Item | Where | What is needed |
 |---|---|---|
-| Instagram feed | Updates page, the box that says "Instagram feed goes here" | Embed the feed (Behold, Elfsight or similar). Keep the "Follow @REA_Sonoma" button. |
+| Instagram feed | Updates page, the four video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
 | Update post placeholder | Updates page, "From the field" | Replace `[Date]`, `[Your next update]` and the placeholder text with a real post, or delete the item. |
 | Student essay | About page, "What is regenerative agriculture? Explained by a student." | Paste the student's write-up and replace `[Student name, grade, school]`. |
 | Rooted 101 schedule | Programs page, "Schedule: Coming soon" | Update when dates are set. |
@@ -47,6 +47,10 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | wally-ben-speaking.jpg | Wally's page | Ben Henry speaking under a flower-covered arbor |
 | wally-hug.jpg | Wally's page | Three people embracing beside a raised bed, seen from behind |
 | wally-sign.jpg | Wally's page | The Wally's Snack Shack sign |
+| video-get-to-know-rea.jpg | Updates, video card "Get to know REA" (Instagram post DROXc6mEYi8) | An REA intern smiling and holding up a strawberry in a farm field |
+| video-just-having-fun.jpg | Updates, video card "Oh my lord" (Instagram post De2zIYqtO-y) | Two people dancing in front of a giant close-up of squash on the vine |
+| video-what-makes-you-happy.jpg | Updates, video card "What makes you happy?" (Instagram reel DbULGYcN58E) | The words "What makes you happy?" over people working together outdoors on a sunny day |
+| video-intern-profile-ruby.jpg | Updates, video card "Intern profile" (Instagram reel DVU0v0hjYTs) | Ruby, an REA intern in overalls, smiling at a picnic table, with the caption "Congrats, Ruby!" |
 
 Every photo of a person is cleared. Mary Beth confirms that everyone pictured has signed a media waiver. Do not add photos she has not supplied.
 
