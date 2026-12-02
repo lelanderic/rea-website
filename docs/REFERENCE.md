@@ -20,7 +20,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page and Donate page |
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
-| Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home page |
+| Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
 | Instagram: `https://www.instagram.com/rea_sonoma` | Updates page and footer |
 | Email: mb@regenerativeeducationalliance.org | Footer. Shown as text so it can be copied. |
 

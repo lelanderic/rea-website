@@ -146,6 +146,9 @@ nav a.give{background:var(--gold);color:var(--gold-ink);padding:8px 16px;font-we
 .em code{font-family:var(--body);font-weight:800;color:var(--ink);user-select:all;word-break:break-all}
 .copy{margin-left:8px;font:inherit;font-size:.85rem;font-weight:800;background:none;color:var(--green);border:1.5px solid var(--green);padding:3px 10px;cursor:pointer}
 
+.updates h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 22px}
+.updates h2+.videos{margin-top:0}
+.updates .item+h2{margin-top:clamp(44px,6vw,64px)}
 .videos{list-style:none;padding:0;margin:26px 0 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px}
 .videos a{display:block;text-decoration:none;color:var(--ink);font-weight:400}
 .videos .thumb{position:relative;display:block;aspect-ratio:2/3;background:var(--dark);overflow:hidden;margin-bottom:12px}
