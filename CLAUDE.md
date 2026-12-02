@@ -54,6 +54,16 @@ same; only the details differ.
    - Browser session: stay on the branch the session gives you (it usually starts with `claude/`).
    - On a Mac: `git switch main && git pull`, then `git switch -c <short-plain-name>`, lowercase with
      hyphens (for example `update-rooted-schedule`).
+   - **Always sync first, automatically.** Before starting each new change, and again right before
+     every push, run `git fetch origin`, then:
+     - if this branch exists on GitHub (`origin/<branch>`), bring in anything new with
+       `git pull --rebase origin <branch>`. Eric sometimes adds a commit to restart a preview, and
+       this keeps the session from falling behind;
+     - if this branch's pull request was already merged (its branch is gone from GitHub, or
+       `gh pr view` says MERGED), restart this same branch from the latest published version with
+       `git switch -C <this-branch> origin/main`, so the next change includes everything already
+       published (the old work is safe in `main`). The next push opens a new pull request.
+     Never ask Mary Beth to do this or tell her about it unless something goes wrong.
 2. **Make the change and check it** (see "Checking a change" below), then commit with a clear message
    and push the branch.
 3. **Open a pull request** with a plain-language title and a description of what visitors will see.
@@ -90,7 +100,11 @@ same; only the details differ.
 7. If something on the live site looks wrong after a merge, fix it or undo it with a new pull request
    (`git revert`), never by rewriting history.
 
-If anything fails in a way you do not understand (a push is rejected, a merge is blocked, GitHub
+If a push is rejected because GitHub has newer commits on the branch, sync as above and push again
+(once). If the sync stops with a conflict, run `git rebase --abort`, leave everything as it was, and
+tell Mary Beth that Eric needs to look at it.
+
+If anything else fails in a way you do not understand (a push is still rejected, a merge is blocked, GitHub
 sign-in has expired), stop, tell Mary Beth in plain words that Eric needs to look at it, and do not try
 workarounds.
 
