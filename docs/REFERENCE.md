@@ -9,7 +9,6 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Instagram feed | Updates page, the box that says "Instagram feed goes here" | Embed the feed (Behold, Elfsight or similar). Keep the "Follow @REA_Sonoma" button. |
 | Update post placeholder | Updates page, "From the field" | Replace `[Date]`, `[Your next update]` and the placeholder text with a real post, or delete the item. |
 | Student essay | About page, "What is regenerative agriculture? Explained by a student." | Paste the student's write-up and replace `[Student name, grade, school]`. |
-| Team role | About page, Liz Sanders shows `[Role]` | Mary Beth to confirm the title. Quotes for team members are optional and not written yet. |
 | Rooted 101 schedule | Programs page, "Schedule: Coming soon" | Update when dates are set. |
 | Scything photos | Programs page, 2x2 grid | Mary Beth may swap in sharper pictures later. Images are `images/scything-1` to `scything-4`. Two are screenshots from video and are soft. |
 
