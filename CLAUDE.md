@@ -150,7 +150,7 @@ another image: tell her to email the photo to Eric, and carry on with the rest o
   waiver. Resize before adding (longest side about 1600px, under about 250 KB; on a Mac:
   `sips -Z 1600 file.jpg`), use a lowercase hyphenated file name, and write alt text that describes
   what is in the photo.
-- **Application form:** one Google Form link is used in 5 places (home, programs and apply pages).
+- **Application form:** one Google Form link is used in 4 places (home, programs and apply pages).
   If it changes, replace every copy.
 - **Donations** go through Zeffy forms; links are listed in `docs/REFERENCE.md`.
 - **Outside links** open in a new tab and carry the screen reader note `(opens in a new tab)`, like the
