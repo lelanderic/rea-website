@@ -28,7 +28,9 @@
       "Bash(gh pr comment *)",
       "Bash(sips *)",
       "Bash(ls *)",
-      "Bash(open *)"
+      "Bash(open *)",
+      "Bash(git fetch)",
+      "Bash(git rebase --abort)"
     ],
     "deny": [
       "Bash(git push --force*)",
