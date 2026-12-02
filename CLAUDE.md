@@ -35,6 +35,7 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
   `images/photo.jpg`, so they work from every page.
 - `site/_redirects` sends the old website's addresses (`/whats-rea/...`, `/projects/...`) to the new
   pages. Old `#programs`-style links are handled by a small script at the bottom of the home page.
+- The "What's new" items appear on both the home page and the Updates page. When one changes, change both.
 - `site/images/` holds every image. `site/_headers` sets caching for Cloudflare.
 - `logos/` holds the REA logo files for print and social media. Not published.
 - `docs/REFERENCE.md` lists open items, every outside link and every image with its alt text.
