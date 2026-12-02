@@ -46,6 +46,12 @@ Hosting is Cloudflare Pages (Eric's account), connected to this GitHub repositor
 GitHub protects `main`: it only changes through a pull request, so nothing reaches the live site
 without a preview first. Do all of the git work yourself; Mary Beth never runs commands or edits files.
 
+**Mary Beth never uses GitHub.** Her whole experience is: she asks for a change, she looks at the
+preview link in her browser, she says "publish it", and she looks at the published page. Never send her
+to GitHub, never ask her to review, approve or merge anything there, and never mention pull requests,
+branches, commits or merging to her. Pull requests are only Eric's record of what changed. Describe
+everything by what visitors will see.
+
 Mary Beth usually works in **Claude Code in the browser (claude.ai/code)**, where the session runs on a
 cloud copy of this repository and starts on its own branch. Eric works on his Mac. The routine is the
 same; only the details differ.
@@ -67,9 +73,8 @@ same; only the details differ.
 2. **Make the change and check it** (see "Checking a change" below), then commit with a clear message
    and push the branch.
 3. **Open a pull request** with a plain-language title and a description of what visitors will see.
-   Use `gh pr create` if it works. If `gh` is not available or not signed in (common in browser
-   sessions), use the session's own "create pull request" option, or tell Mary Beth exactly which
-   button to click.
+   Use `gh pr create` if it works, otherwise the session's own option for creating one. Do this
+   silently: do not mention the pull request or link to it in your reply to her.
 4. **Give her the preview link, every time, in the same reply as the push.** This is required, not
    optional. Do not tell her to wait, and do not estimate how long it will take: the preview is
    normally ready within about 30 seconds, and the link works as soon as it is.
@@ -88,11 +93,13 @@ same; only the details differ.
      Link straight to the page that changed (add `/about/`, `/programs/` and so on), not just the home
      page.
    - If she says the link does not work, wait a minute and ask her to reload. If it still fails, tell
-     her to open the pull request, click the **Checks** tab, choose **Cloudflare Pages**, and click the
-     Branch Preview URL there (not "Details" or "View logs", which go to Eric's Cloudflare account).
+     her plainly that the preview isn't working yet and that Eric needs to look at it. Do not send
+     her to GitHub or Cloudflare to find it.
 5. **More changes** she asks for go on the same branch. Give the preview block again after each push.
-6. **Publish** only when she says it looks right: `gh pr merge --squash --delete-branch` if it works;
-   otherwise tell her to open the pull request on GitHub, click **Squash and merge**, then **Confirm**.
+6. **Publish** only when she says it looks right ("publish it", "looks good", "put it live"):
+   merge it yourself with `gh pr merge --squash --delete-branch`, or the session's own merge option.
+   If you cannot publish it yourself, tell her plainly that it is ready but Eric needs to publish it.
+   Do not ask her to do it on GitHub.
    Then tell her where to see the published version, linking straight to the changed page:
    `https://rea-website-404.pages.dev/...` (after launch: `https://www.regenerativeeducationalliance.org/...`).
    It updates within about a minute. She can keep working in the same session: do not suggest a new
