@@ -8,14 +8,15 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 |---|---|---|
 | Instagram feed | Updates page, the four video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
 | Student essay | About page, "What is regenerative agriculture? Explained by a student." | Paste the student's write-up and replace `[Student name, grade, school]`. |
-| Rooted 101 schedule | Programs page, "Schedule: Coming soon" | Update when dates are set. |
+| New 2027 sign-up form | Every "Apply", "Join Rooted 101" and "Open the sign-up form" button | Buttons still point to the old 2026-27 form. Mary Beth will send the new link; replace every copy (see Application form below). |
+| Adult payment link | Apply page, Adults column (and Programs page, Rooted 101 "Adults") | Adults pay a suggested $20 per class through a Zeffy form that is not made yet. Mary Beth will send the link. |
 | Scything photos | Programs page, 2x2 grid | Mary Beth may swap in sharper pictures later. Images are `images/scything-1` to `scything-4`. Two are screenshots from video and are soft. |
 
 ## Links used on the site
 
 | Link | Where it appears |
 |---|---|
-| Application form: `https://docs.google.com/forms/d/e/1FAIpQLSd1CLrE70inJYmf9Jd1HgfT0IkQ4Tnf_tJI5LchMt3x2vRIuw/viewform?usp=header` | **One application for everyone.** It appears in 4 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, and "Open the application" on the Apply page. If the form address changes, replace it everywhere (find and replace). Currently a placeholder form: Mary Beth will confirm the final one. |
+| Application form: `https://docs.google.com/forms/d/e/1FAIpQLSd1CLrE70inJYmf9Jd1HgfT0IkQ4Tnf_tJI5LchMt3x2vRIuw/viewform?usp=header` | **One application for everyone.** It appears in 4 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, and "Open the sign-up form" on the Apply page. If the form address changes, replace it everywhere (find and replace). Currently a placeholder form: Mary Beth will confirm the final one. |
 | Donate (general): `https://www.zeffy.com/en-US/donation-form/5f69ba49-511b-429a-8774-bf36b89f3a90` | Donate page, "Donate to REA" button (the header Donate button goes to the Donate page) |
 | Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page and Donate page |
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
