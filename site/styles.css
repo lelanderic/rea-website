@@ -136,6 +136,11 @@ nav a.give{background:var(--gold);color:var(--gold-ink);padding:8px 16px;font-we
 .path .hl{margin:0}
 .path .intro{margin:0}
 
+.path ul.sub{margin:14px 0 0;padding-left:18px;border-left:2px solid var(--gold);gap:12px}
+.path ul.sub li{border-top:0;padding-top:0}
+.path ul.sub li b{font-size:1.02rem;color:var(--gold)}
+.case-note{text-align:center;margin:28px 0 0;color:var(--dark-muted);font-size:1.1rem}
+.case-note b{display:block;font-family:var(--display);font-weight:600;color:var(--dark-ink);font-size:1.4rem;margin-bottom:2px}
 @media (max-width:760px){.two{grid-template-columns:1fr}}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:36px;border-top:1px solid var(--line)}
 .how div{padding:20px 24px 0 0;min-width:0}
