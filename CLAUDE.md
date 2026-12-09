@@ -143,6 +143,8 @@ another image: tell her to email the photo to Eric, and carry on with the rest o
 
 - Plain, natural wording. Sentence case for every heading and button. No all-caps labels, no tag
   pills, no decorative arrows.
+- No "eyebrows" (small labels or kickers above a heading) and nothing else that reads as a template or
+  AI-generated look. Put that information in the text or a facts line instead.
 - Never describe farms as "real" (not "real farms"). Use "working farms" or just "farms".
 - Avoid claims that could expose REA to legal risk. If unsure, ask Mary Beth; she checks with
   Inquiring Systems.
