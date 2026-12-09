@@ -42,7 +42,9 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
 
 ## How changes go live
 
-Hosting is Cloudflare Pages (Eric's account), connected to this GitHub repository.
+Hosting is Cloudflare Pages (Eric's account), connected to this GitHub repository. The live site is
+https://www.regenerativeeducationalliance.org (launched December 8, 2026); the address without `www`
+redirects there through a Cloudflare redirect rule.
 
 GitHub protects `main`: it only changes through a pull request, so nothing reaches the live site
 without a preview first. Do all of the git work yourself; Mary Beth never runs commands or edits files.
@@ -102,7 +104,7 @@ same; only the details differ.
    If you cannot publish it yourself, tell her plainly that it is ready but Eric needs to publish it.
    Do not ask her to do it on GitHub.
    Then tell her where to see the published version, linking straight to the changed page:
-   `https://rea-website-404.pages.dev/...` (after launch: `https://www.regenerativeeducationalliance.org/...`).
+   `https://www.regenerativeeducationalliance.org/...`.
    It updates within about a minute. She can keep working in the same session: do not suggest a new
    session. Her next request is a new change, so sync first (step 1), which restarts the branch from
    the latest published version.
