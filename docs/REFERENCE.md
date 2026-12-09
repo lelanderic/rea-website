@@ -22,6 +22,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
 | Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
 | Instagram: `https://www.instagram.com/rea_sonoma` | Updates page and footer |
+| Video "Why local farms need us, and we need local farms": `https://youtu.be/REyA2hdWAU4` | About page, video card at the end of "Our story" |
 | Email: mb@regenerativeeducationalliance.org | Footer. Shown as text so it can be copied. |
 
 All outside links open in a new tab and carry a screen reader note.
@@ -46,6 +47,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | wally-ben-speaking.jpg | Wally's page | Ben Henry speaking under a flower-covered arbor |
 | wally-hug.jpg | Wally's page | Three people embracing beside a raised bed, seen from behind |
 | wally-sign.jpg | Wally's page | The Wally's Snack Shack sign |
+| video-rea-fern-homestead.jpg | About page, video card "Why local farms need us, and we need local farms" (YouTube REyA2hdWAU4, filmed by Axel Torres) | Tomi Henry of Fern Homestead speaking in front of a red barn |
 | video-get-to-know-rea.jpg | Updates, video card "Get to know REA" (Instagram post DROXc6mEYi8) | An REA intern smiling and holding up a strawberry in a farm field |
 | video-just-having-fun.jpg | Updates, video card "Oh my lord" (Instagram post De2zIYqtO-y) | Two people dancing in front of a giant close-up of squash on the vine |
 | video-what-makes-you-happy.jpg | Updates, video card "What makes you happy?" (Instagram reel DbULGYcN58E) | The words "What makes you happy?" over people working together outdoors on a sunny day |
