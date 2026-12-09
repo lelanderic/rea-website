@@ -54,7 +54,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | video-what-makes-you-happy.jpg | Updates, video card "What makes you happy?" (Instagram reel DbULGYcN58E) | The words "What makes you happy?" over people working together outdoors on a sunny day |
 | video-intern-profile-ruby.jpg | Updates, video card "Intern profile" (Instagram reel DVU0v0hjYTs) | Ruby, an REA intern in overalls, smiling at a picnic table, with the caption "Congrats, Ruby!" |
 | video-squashgiving.jpg | Updates, video card "Squashgiving shenanigans" (Instagram reel Df3VLkuti5N) | Someone in a yellow chicken costume lounging on a couch piled with squash, with the caption “All proceeds support REA’s teen farmers” |
-| video-kaya-and-papa.jpg | Updates, video card "Kaya and Papa" (Instagram reel Dgql5fPND0-) | An adult digging and a young child at a wheelbarrow, planting a young tree in a farm field |
+| video-kaya-and-papa.jpg | Updates, video card "Kaya and Papa" (Instagram reel Dgql5fPND0-) | A young child watching an adult pour soil into a freshly dug hole in a field, with the caption “Different kind of dirt?” |
 | video-chicken-out-of-petaluma.jpg | Updates, video card "You can take the chicken out of Petaluma" (Instagram reel DgoyWLmtaUC) | A laughing child in a chicken hat on a beach, with two chickens in front |
 | video-petaluma-pride.jpg | Updates, video card "Petaluma Pride" (Instagram reel Deviwrwt7UE) | A person in a park holding up a hand-painted sign that says “Cluck fentanyl” |
 
