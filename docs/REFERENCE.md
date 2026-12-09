@@ -18,7 +18,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 |---|---|
 | Application form: `https://docs.google.com/forms/d/e/1FAIpQLSdvgp55VPxRmKX-Fo91q-FUYybZ6ysfTiq92MCupoAA7Bq3wA/viewform?usp=publish-editor` | **One application for everyone.** It appears in 4 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, and "Open the sign-up form" on the Apply page. If the form address changes, replace it everywhere (find and replace). This is the 2027 sign-up form for all activities (interns, volunteers, adult learners). |
 | Donate (general): `https://www.zeffy.com/en-US/donation-form/5f69ba49-511b-429a-8774-bf36b89f3a90` | Donate page, "Donate to REA" button (the header Donate button goes to the Donate page) |
-| Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page and Donate page |
+| Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page, Donate page, and the Wally's Snack Shack program on the Programs page |
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
 | Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
@@ -49,7 +49,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | wally-build-1.jpg, wally-build-2.jpg, wally-build-3.jpg | Wally's page | Volunteers building raised beds and sharing a meal |
 | wally-ben-speaking.jpg | Wally's page | Ben Henry speaking under a flower-covered arbor |
 | wally-hug.jpg | Wally's page | Three people embracing beside a raised bed, seen from behind |
-| wally-sign.jpg | Wally's page | The Wally's Snack Shack sign |
+| wally-sign.jpg | Wally's page; Programs, Wally's Snack Shack | The Wally's Snack Shack sign |
 | video-rea-fern-homestead.jpg | About page, video card "Why local farms need us, and we need local farms" (YouTube REyA2hdWAU4, filmed by Axel Torres) | Tomi Henry of Fern Homestead speaking in front of a red barn |
 | video-get-to-know-rea.jpg | Updates, video card "Get to know REA" (Instagram post DROXc6mEYi8) | An REA intern smiling and holding up a strawberry in a farm field |
 | video-just-having-fun.jpg | Updates, video card "Oh my lord" (Instagram post De2zIYqtO-y) | Two people dancing in front of a giant close-up of squash on the vine |
