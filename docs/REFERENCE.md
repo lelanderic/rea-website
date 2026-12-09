@@ -7,7 +7,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Item | Where | What is needed |
 |---|---|---|
 | Coming Home event (Dec 16, 2026) | "What's new" on the home and Updates pages | Remove after the event. |
-| Instagram feed | Updates page, the four video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
+| Instagram feed | Updates page, the eight video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
 | Student essay | About page (section removed for now) | When Mary Beth sends the essay, add a section after "Our story": heading "What is regenerative agriculture?", the line "Explained by a student.", the essay, and the student's name, grade and school. Then swap the backgrounds of "The team" and "Our partners" back so the sections alternate. |
 | Adult payment link | Apply page, Adults column (and Programs page, Rooted 101 "Adults") | Adults pay a suggested $20 per class through a Zeffy form that is not made yet. Mary Beth will send the link. |
 | Scything photos | Programs page, 2x2 grid | Mary Beth may swap in sharper pictures later. Images are `images/scything-1` to `scything-4`. Two are screenshots from video and are soft. |
@@ -53,6 +53,10 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | video-just-having-fun.jpg | Updates, video card "Oh my lord" (Instagram post De2zIYqtO-y) | Two people dancing in front of a giant close-up of squash on the vine |
 | video-what-makes-you-happy.jpg | Updates, video card "What makes you happy?" (Instagram reel DbULGYcN58E) | The words "What makes you happy?" over people working together outdoors on a sunny day |
 | video-intern-profile-ruby.jpg | Updates, video card "Intern profile" (Instagram reel DVU0v0hjYTs) | Ruby, an REA intern in overalls, smiling at a picnic table, with the caption "Congrats, Ruby!" |
+| video-squashgiving.jpg | Updates, video card "Squashgiving shenanigans" (Instagram reel Df3VLkuti5N) | Someone in a yellow chicken costume lounging on a couch piled with squash, with the caption “All proceeds support REA’s teen farmers” |
+| video-kaya-and-papa.jpg | Updates, video card "Kaya and Papa" (Instagram reel Dgql5fPND0-) | An adult digging and a young child at a wheelbarrow, planting a young tree in a farm field |
+| video-chicken-out-of-petaluma.jpg | Updates, video card "You can take the chicken out of Petaluma" (Instagram reel DgoyWLmtaUC) | A laughing child in a chicken hat on a beach, with two chickens in front |
+| video-petaluma-pride.jpg | Updates, video card "Petaluma Pride" (Instagram reel Deviwrwt7UE) | A person in a park holding up a hand-painted sign that says “Cluck fentanyl” |
 
 Every photo of a person is cleared. Mary Beth confirms that everyone pictured has signed a media waiver. Do not add photos she has not supplied.
 
