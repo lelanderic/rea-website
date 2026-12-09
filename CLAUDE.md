@@ -20,7 +20,7 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
   | `/programs/` | `site/programs/index.html` |
   | `/apply/` | `site/apply/index.html` |
   | `/updates/` | `site/updates/index.html` |
-| `/videos/` | `site/videos/index.html` |
+  | `/videos/` | `site/videos/index.html` |
   | `/about/` | `site/about/index.html` |
   | `/wally/` | `site/wally/index.html` (Wally's Snack Shack) |
   | `/donate/` | `site/donate/index.html` |
