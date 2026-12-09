@@ -81,13 +81,14 @@
 .look-3 .three div:nth-child(1) .snap{transform:rotate(-2.5deg)}
 .look-3 .three div:nth-child(2) .snap{transform:rotate(2deg)}
 .look-3 .three div:nth-child(3) .snap{transform:rotate(-1.5deg)}
-.look-3 .soft .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;align-items:start}
-.look-3 .soft h2{grid-column:1/-1}
+.look-3 .soft .wrap{columns:2;column-gap:30px}
+.look-3 .soft h2{column-span:all;margin-bottom:34px!important}
+.look-3 .soft .item{display:inline-block;width:calc(100% - 8px);break-inside:avoid;margin:0 4px 30px;padding-top:30px}
+.look-3 .soft .item::before{top:9px}
 .look-3 .item{display:block;border-top:0;background:var(--paper);padding:22px 24px 24px;box-shadow:0 2px 10px rgba(0,0,0,.12);position:relative}
 .look-3 .item:nth-of-type(odd){transform:rotate(-.7deg)}.look-3 .item:nth-of-type(even){transform:rotate(.8deg)}
 .look-3 .item::before{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--rust);box-shadow:0 2px 3px rgba(0,0,0,.3)}
 .look-3 .item .time{margin-bottom:6px}
-.look-3 .soft .pinned{position:relative;grid-row:span 2;align-self:stretch;min-height:300px;transform:rotate(1.5deg)}
 .look-3 .impact .wrap{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:auto auto 1fr;column-gap:clamp(24px,4vw,56px);align-items:start}
 .look-3 .impact .src{margin-top:14px}
 .look-3 .impact h2,.look-3 .impact .big,.look-3 .impact .src{grid-column:1}
@@ -95,7 +96,7 @@
 .look-3 .s4{width:70%;height:50%;left:0;top:2%;transform:rotate(3deg);z-index:2}
 .look-3 .s5{width:44%;height:58%;right:0;top:20%;transform:rotate(-4deg);z-index:3}
 .look-3 .s6{width:62%;height:42%;left:6%;bottom:0;transform:rotate(-1.5deg)}
-@media (max-width:760px){.look-3 .hero-snap .wrap,.look-3 .soft .wrap,.look-3 .impact .wrap{grid-template-columns:1fr}.look-3 .snaps{min-height:360px}.look-3 .impact .side{grid-column:1;grid-row:auto;min-height:360px;margin-top:20px}.look-3 .soft .pinned{grid-row:auto;aspect-ratio:4/3;min-height:0}.look-3 .three div:not(:last-child){padding-bottom:24px}}
+@media (max-width:760px){.look-3 .hero-snap .wrap,.look-3 .impact .wrap{grid-template-columns:1fr}.look-3 .soft .wrap{columns:1}.look-3 .snaps{min-height:360px}.look-3 .impact .side{grid-column:1;grid-row:auto;min-height:360px;margin-top:20px}.look-3 .three div:not(:last-child){padding-bottom:24px}}
 
 /* ---------- 4. Garden stand ---------- */
 .look-4 .btn{border-radius:12px}
