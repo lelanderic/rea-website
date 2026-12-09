@@ -303,3 +303,17 @@ main{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .mem .pics figure:nth-child(odd){transform:rotate(-1deg)}.mem .pics figure:nth-child(even){transform:rotate(1deg)}
 @media (max-width:760px){.prog .pic:not(.quad) img{inset:auto;width:100%;height:auto}}
 .more-videos{margin-top:clamp(36px,5vw,56px);font-size:1.15rem}
+.welcome-band{padding-top:0}
+.welcome{max-width:780px;background:var(--paper);box-shadow:0 3px 14px rgba(0,0,0,.14);padding:clamp(22px,4vw,38px);transform:rotate(-.4deg)}
+.welcome h2{font-size:clamp(1.8rem,4vw,2.4rem);color:var(--green);margin-bottom:12px}
+.welcome p{font-size:1.15rem}
+.home .welcome{margin-inline:auto}
+.apply-top .welcome{margin:40px auto 0;text-align:left}
+.apply-top .cta{justify-content:center}
+.holiday{padding-top:0}
+.holiday-in{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center}
+.holiday h2{font-size:clamp(2rem,4.5vw,3rem);color:var(--green)}
+.holiday .dates{font-family:var(--display);font-weight:600;font-size:1.3rem;color:var(--rust);margin:8px 0 14px}
+.holiday p{max-width:46ch}
+.holiday-in img{width:100%;max-width:420px;justify-self:center;background:var(--paper);padding:10px 10px 34px;box-shadow:0 3px 14px rgba(0,0,0,.18);transform:rotate(1.5deg)}
+@media (max-width:760px){.holiday-in{grid-template-columns:1fr}.holiday-in img{max-width:340px}}
