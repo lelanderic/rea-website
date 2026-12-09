@@ -23,6 +23,8 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
 | Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
 | Instagram: `https://www.instagram.com/rea_sonoma` | Updates page and footer |
+| Statement on immigration raids (Instagram post): `https://www.instagram.com/p/DgJCd42Gy2t/` | Updates page, end of "REA stands with our immigrant neighbors" |
+| Phone numbers in that statement: Redwood Empire Food Bank 707-523-7903, proxy line 707-523-7905, Rapid Response hotline 707-800-4544 | Updates page, "Where to find help". Tappable on phones. Check they are still current from time to time. |
 | Video "Why local farms need us, and we need local farms": `https://youtu.be/REyA2hdWAU4` | About page, video card at the end of "Our story" |
 | Email: mb@regenerativeeducationalliance.org | Footer. Shown as text so it can be copied. |
 
