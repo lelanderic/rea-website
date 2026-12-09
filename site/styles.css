@@ -302,3 +302,4 @@ main{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .mem .pics img{padding:8px 8px 26px}
 .mem .pics figure:nth-child(odd){transform:rotate(-1deg)}.mem .pics figure:nth-child(even){transform:rotate(1deg)}
 @media (max-width:760px){.prog .pic:not(.quad) img{inset:auto;width:100%;height:auto}}
+.more-videos{margin-top:clamp(36px,5vw,56px);font-size:1.15rem}
