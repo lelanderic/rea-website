@@ -7,6 +7,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Item | Where | What is needed |
 |---|---|---|
 | Coming Home event (Dec 16, 2026) | "What's new" on the home and Updates pages | Remove after the event. |
+| Holiday giving drive (Nov 14 to Dec 31, 2026) | Top of "What's new" on the home and Updates pages, and the first section of the Donate page (with the flyer) | Remove all three after December 31. |
 | Instagram feed | Videos page, the eight video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
 | Student essay | About page (section removed for now) | When Mary Beth sends the essay, add a section after "Our story": heading "What is regenerative agriculture?", the line "Explained by a student.", the essay, and the student's name, grade and school. Then swap the backgrounds of "The team" and "Our partners" back so the sections alternate. |
 | Adult payment link | Apply page, Adults column (and Programs page, Rooted 101 "Adults") | Adults pay a suggested $20 per class through a Zeffy form that is not made yet. Mary Beth will send the link. |
@@ -17,6 +18,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Link | Where it appears |
 |---|---|
 | Application form: `https://docs.google.com/forms/d/e/1FAIpQLSdvgp55VPxRmKX-Fo91q-FUYybZ6ysfTiq92MCupoAA7Bq3wA/viewform?usp=publish-editor` | **One application for everyone.** It appears in 4 places: the home page "Join Rooted 101" button, Rooted 101 "Apply", "Tell us your idea" under Build your own project, and "Open the sign-up form" on the Apply page. If the form address changes, replace it everywhere (find and replace). This is the 2027 sign-up form for all activities (interns, volunteers, adult learners). |
+| Holiday giving drive (Zeffy campaign): `https://www.zeffy.com/en-US/o/fundraising/campaigns/hub?formId=28b17c19-4f2e-4ec6-a3d2-452192dd62db&tab=overview` | Holiday drive item in "What's new" (home and Updates) and the Donate page. Remove after Dec 31, 2026. |
 | Donate (general): `https://www.zeffy.com/en-US/donation-form/5f69ba49-511b-429a-8774-bf36b89f3a90` | Donate page, "Donate to REA" button (the header Donate button goes to the Donate page) |
 | Wally's Snack Shack giving: `https://www.zeffy.com/en-US/donation-form/wallys-snack-shack` | Wally's page, Donate page, and the Wally's Snack Shack program on the Programs page |
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
@@ -36,6 +38,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 
 | File | Used on | Alt text in the page |
 |---|---|---|
+| holiday-giving-drive-flyer.jpg | Donate page, holiday giving drive (remove after Dec 31, 2026) | Holiday giving drive flyer: a teen in a gray hoodie holding the front hooves of a small white and black goat in a green pasture, with the words "Give the gift of regeneration" and "Scan to give" |
 | rea-logo.png | Header, footer, browser tab icon | REA logo |
 | home-hero-group.jpg | Home hero, social preview image | REA students and mentors standing together outdoors |
 | rooted-101-goat.jpg | Programs, Rooted 101 | A student smiling at a goat on a farm |
