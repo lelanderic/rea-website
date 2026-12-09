@@ -176,7 +176,16 @@ nav a.give{background:var(--gold);color:var(--gold-ink);padding:8px 16px;font-we
 .about-in p{margin-top:16px;color:var(--muted);max-width:50ch}
 .case{margin-top:22px;font-family:var(--display);font-size:1.4rem;color:var(--ink)!important}
 .case span{color:var(--green)}
+.about-in h3,.story h3{font-size:1.4rem;margin-top:28px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);margin-top:clamp(24px,4vw,40px)}
+.mv>div{border-left:6px solid var(--gold);padding-left:20px}
+.mv h2{font-size:1.4rem;color:var(--green)}
+.mv p{margin-top:6px;font-size:1.15rem;max-width:52ch}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);margin-top:clamp(12px,2vw,24px)}
+.story p{margin-top:12px;color:var(--muted);max-width:60ch}
+.story p+p{margin-top:12px}
 @media (max-width:820px){.about-in{grid-template-columns:1fr}}
+@media (max-width:820px){.mv,.story{grid-template-columns:1fr}}
 .essay{border-left:6px solid var(--gold);padding-left:24px;margin-top:26px;max-width:64ch}
 .essay p+p{margin-top:12px}
 .partners{margin-top:10px}
