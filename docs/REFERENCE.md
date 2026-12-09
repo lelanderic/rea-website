@@ -7,7 +7,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Item | Where | What is needed |
 |---|---|---|
 | Instagram feed | Updates page, the four video cards (picture, title, "Watch on Instagram" link) | For now, Mary Beth picks videos and the cards link to them. A live feed (Behold, Elfsight or similar) may replace the cards later; ask Eric first. Keep the "Follow @REA_Sonoma" button. |
-| Student essay | About page, "What is regenerative agriculture? Explained by a student." | Paste the student's write-up and replace `[Student name, grade, school]`. |
+| Student essay | About page (section removed for now) | When Mary Beth sends the essay, add a section after "Why REA exists": heading "What is regenerative agriculture?", the line "Explained by a student.", the essay, and the student's name, grade and school. Then swap the backgrounds of "The team" and "Our partners" back so the sections alternate. |
 | Adult payment link | Apply page, Adults column (and Programs page, Rooted 101 "Adults") | Adults pay a suggested $20 per class through a Zeffy form that is not made yet. Mary Beth will send the link. |
 | Scything photos | Programs page, 2x2 grid | Mary Beth may swap in sharper pictures later. Images are `images/scything-1` to `scything-4`. Two are screenshots from video and are soft. |
 
