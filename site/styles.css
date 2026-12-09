@@ -68,7 +68,6 @@ nav a.give{background:var(--gold);color:var(--gold-ink);padding:8px 16px;font-we
 
 /* Wally's page: quieter, softer */
 .mem .pagehead{text-align:center;padding-bottom:12px}
-.mem .eyebrow{font-family:var(--body);font-size:1rem;color:var(--muted);margin-bottom:14px}
 .mem .pagehead h1{font-family:'Lora',Georgia,serif;font-weight:500;font-size:clamp(2.4rem,6vw,4rem);line-height:1.1}
 .mem .pagehead .lead{margin-inline:auto;font-family:'Lora',Georgia,serif;font-style:italic;font-size:1.25rem}
 .mem .sprig{display:block;margin:26px auto 0;color:var(--green)}
@@ -240,3 +239,60 @@ footer a{color:var(--gold)}
 .foot{display:flex;flex-wrap:wrap;gap:20px 56px;justify-content:space-between}
 .foot p+p{margin-top:4px}
 .prog .pic.quad{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}.prog .pic.quad img{position:static;width:100%;height:100%;min-height:0}@media(max-width:760px){.prog .pic.quad{min-height:340px}}
+
+/* Snapshot look: home page photos as taped prints, What's new as pinned notes */
+main{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E")}
+.home section{padding-block:clamp(40px,5vw,72px)}
+.btn,nav a.give{border-radius:6px}
+.snaps figure,figure.snap{margin:0}
+.hero-snap{padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,64px)}
+.hero-snap .wrap{max-width:1240px;display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero-snap h1{font-size:clamp(2.8rem,7vw,5rem);line-height:.98;color:var(--green)}
+.hero-snap p{font-size:1.25rem;max-width:36ch;margin-top:18px}
+.hero-snap p.cta-note{font-size:1.02rem;color:var(--muted);max-width:52ch}
+.hero-snap .btn.line{color:var(--green)}
+.snaps{position:relative;min-height:clamp(380px,50vw,640px)}
+.snaps figure,.snap{background:var(--paper);padding:10px 10px 34px;box-shadow:0 3px 14px rgba(0,0,0,.18);position:absolute}
+.snaps img,.snap img{width:100%;height:100%;object-fit:cover}
+.snaps figure::before,.snap::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:var(--gold);opacity:.7;transform:rotate(-3deg);z-index:1}
+.s1{width:64%;height:58%;left:0;top:5%;transform:rotate(-3deg);z-index:2}
+.s2{width:40%;height:64%;right:0;top:0;transform:rotate(4deg)}
+.s3{width:52%;height:46%;right:6%;bottom:0;transform:rotate(-2deg);z-index:3}
+.three{border-top:0;gap:clamp(20px,4vw,44px)}
+.three div{padding:0}
+.three .snap{position:relative;margin-bottom:24px;aspect-ratio:1/1.1}
+.three div:nth-child(1) .snap{transform:rotate(-2.5deg)}
+.three div:nth-child(2) .snap{transform:rotate(2deg)}
+.three div:nth-child(3) .snap{transform:rotate(-1.5deg)}
+.board{columns:2;column-gap:30px}
+.board .item{display:inline-block;width:calc(100% - 8px);break-inside:avoid;margin:0 4px 30px;padding-top:30px}
+.board .item::before{top:9px}
+.item{display:block;border-top:0;background:var(--paper);padding:22px 24px 24px;box-shadow:0 2px 10px rgba(0,0,0,.12);position:relative}
+.item:nth-of-type(odd){transform:rotate(-.7deg)}.item:nth-of-type(even){transform:rotate(.8deg)}
+.item::before{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--rust);box-shadow:0 2px 3px rgba(0,0,0,.3)}
+.item .time{margin-bottom:6px}
+.impact .wrap{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:auto auto 1fr;column-gap:clamp(24px,4vw,56px);align-items:start}
+.impact .src{margin-top:14px}
+.impact h2,.impact .big,.impact .src{grid-column:1}
+.impact .side{grid-column:2;grid-row:1/span 3;min-height:clamp(380px,40vw,520px)}
+.s4{width:70%;height:50%;left:0;top:2%;transform:rotate(3deg);z-index:2}
+.s5{width:44%;height:58%;right:0;top:20%;transform:rotate(-4deg);z-index:3}
+.s6{width:62%;height:42%;left:6%;bottom:0;transform:rotate(-1.5deg)}
+@media (max-width:760px){.hero-snap .wrap,.impact .wrap{grid-template-columns:1fr}.board{columns:1}.snaps{min-height:360px}.impact .side{grid-column:1;grid-row:auto;min-height:360px;margin-top:20px}.three div:not(:last-child){padding-bottom:24px}}
+
+/* Photos as prints on the other pages: light touch, one piece of tape per page at most */
+.prog .pic:not(.quad){background:var(--paper);padding:10px 10px 34px;box-shadow:0 3px 14px rgba(0,0,0,.18);transform:rotate(-1deg)}
+.prog .pic:not(.quad) img{inset:10px 10px 34px;width:calc(100% - 20px);height:calc(100% - 44px)}
+.prog.flip .pic:not(.quad){transform:rotate(1deg)}
+.prog:first-child .pic::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:26px;margin-left:-45px;background:var(--gold);opacity:.7;transform:rotate(-3deg);z-index:1}
+.prog .pic.quad img{border:6px solid var(--paper);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.prog .pic.quad img:nth-child(1){transform:rotate(-1.5deg)}.prog .pic.quad img:nth-child(2){transform:rotate(1.2deg)}.prog .pic.quad img:nth-child(3){transform:rotate(1deg)}.prog .pic.quad img:nth-child(4){transform:rotate(-1deg)}
+.about-in img{background:var(--paper);padding:10px 10px 34px;box-shadow:0 3px 14px rgba(0,0,0,.18);transform:rotate(1.5deg)}
+.feature-video .thumb{border:10px solid var(--paper);box-shadow:0 3px 14px rgba(0,0,0,.18)}
+.videos .thumb{border:8px solid var(--paper);box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.videos li:nth-child(odd) .thumb{transform:rotate(-.8deg)}.videos li:nth-child(even) .thumb{transform:rotate(.8deg)}
+.statement .help{background:var(--paper);box-shadow:0 2px 10px rgba(0,0,0,.12);transform:rotate(-.4deg)}
+.mem figure img{background:var(--paper);padding:10px 10px 34px;box-shadow:0 3px 14px rgba(0,0,0,.18)}
+.mem .pics img{padding:8px 8px 26px}
+.mem .pics figure:nth-child(odd){transform:rotate(-1deg)}.mem .pics figure:nth-child(even){transform:rotate(1deg)}
+@media (max-width:760px){.prog .pic:not(.quad) img{inset:auto;width:100%;height:auto}}
