@@ -20,16 +20,17 @@ about anything technical (GitHub, Cloudflare, DNS, the domain).
   | `/programs/` | `site/programs/index.html` |
   | `/apply/` | `site/apply/index.html` |
   | `/updates/` | `site/updates/index.html` |
+| `/videos/` | `site/videos/index.html` |
   | `/about/` | `site/about/index.html` |
   | `/wally/` | `site/wally/index.html` (Wally's Snack Shack) |
   | `/donate/` | `site/donate/index.html` |
   | anything missing | `site/404.html` |
 
 - **The header, menu and footer are copied into every page.** When one of them changes, make the
-  same change in all eight HTML files (the seven pages and `404.html`) and check that they match.
+  same change in all nine HTML files (the eight pages and `404.html`) and check that they match.
 - `site/styles.css` holds all the styling for every page. Do not put new styles inside a page.
 - Every page links to it as `/styles.css?v=<date>`. **Whenever `styles.css` changes, change that date to
-  today in all eight HTML files**, or browsers that saved the old copy will show the new page with the
+  today in all nine HTML files**, or browsers that saved the old copy will show the new page with the
   old styling.
 - Each page has its own `<title>`, description and social-sharing tags in its `<head>`. If a page's
   heading or purpose changes, update them too. A new page also needs a line in `site/sitemap.xml`
@@ -145,7 +146,8 @@ another image: tell her to email the photo to Eric, and carry on with the rest o
   pills, no decorative arrows.
 - The look is "snapshots": photos are shown as prints (paper border, soft shadow, slight tilt) on a
   faint paper texture. Tape and pins are used sparingly: taped prints and pinned "What's new" notes on
-  the home page, the pinned notes on Updates, and at most one piece of tape on any other page.
+  the home page, the pinned notes on Updates, and little tape anywhere else (a matching pair, like the two cards on the Apply page,
+  is fine; tape on one item of a pair and not the other is not).
 - No "eyebrows" (small labels or kickers above a heading) and nothing else that reads as a template or
   AI-generated look. Put that information in the text or a facts line instead.
 - Never describe farms as "real" (not "real farms"). Use "working farms" or just "farms".
