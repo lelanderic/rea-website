@@ -40,6 +40,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 | File | Used on | Alt text in the page |
 |---|---|---|
 | holiday-giving-drive-flyer.jpg | Donate page, holiday giving drive (remove after Dec 31, 2026) | Holiday giving drive flyer: a teen in a gray hoodie holding the front hooves of a small white and black goat in a green pasture, with the words "Give the gift of regeneration" and "Scan to give" |
+| rooted-101-flyer.pdf | Programs page (under the schedule) and Apply page (next to the sign-up button): two-page Rooted 101 flyer to download. Replace it when the flyer changes. | (PDF, linked as "Download the Rooted 101 flyer (PDF)") |
 | rea-logo.png | Header, footer, browser tab icon | REA logo |
 | home-hero-group.jpg | Home hero, social preview image | REA students and mentors standing together outdoors |
 | rooted-101-goat.jpg | Programs, Rooted 101 | A student smiling at a goat on a farm |
