@@ -42,7 +42,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 |---|---|---|
 | holiday-giving-drive-flyer.jpg | Donate page, holiday giving drive (remove after Dec 31, 2026) | Holiday giving drive flyer: a teen in a gray hoodie holding the front hooves of a small white and black goat in a green pasture, with the words "Give the gift of regeneration" and "Scan to give" |
 | rooted-101-flyer.pdf | Programs page (under the schedule) and Apply page (next to the sign-up button): two-page Rooted 101 flyer to download. Replace it when the flyer changes. | (PDF, linked as "Download the Rooted 101 flyer (PDF)") |
-| thumb-tracker.jpg, thumb-holiday-drive.jpg, thumb-rooted-101-flyer.jpg, thumb-wally-sign.jpg | Small thumbnails on the What's new cards (home and Updates): tracker chart, holiday flyer (remove with the drive after Dec 31), Rooted 101 flyer, Wally's sign | See the cards for alt text |
+| thumb-*.jpg (tracker, holiday-drive, immigrant-statement, coming-home, rooted-101-flyer, wally-sign, food-waste-film) | Pictures on the What's new cards (home and Updates), one per card; remove a card's thumbnail with the card (holiday drive after Dec 31) | See the cards for alt text |
 | tracker-topics.jpg, tracker-fiscal-years.jpg, tracker-actions.jpg, tracker-numbers.jpg | About page, "What the County is doing for agriculture": four tracker screenshots stacked like a pile of prints beside the text, linked to the tracker | Describe the tracker summary boxes, the crop value chart, and the workplan by fiscal year (see the page for full alt text) |
 | rea-logo.png | Header, footer, browser tab icon | REA logo |
 | home-hero-group.jpg | Home hero, social preview image | REA students and mentors standing together outdoors |
