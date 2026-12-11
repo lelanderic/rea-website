@@ -169,8 +169,9 @@ another image: tell her to email the photo to Eric, and carry on with the rest o
 - **Outside links** open in a new tab and carry the screen reader note `(opens in a new tab)`, like the
   existing ones.
 - **Accessibility:** one h1 per page, alt text on every image, keep the skip link and visible focus.
-- **Do not add the Luma Data / Sonoma County Agriculture Workplan Tracker link** until Eric and Mary
-  Beth say it is ready.
+- The Sonoma County Agriculture Workplan Tracker (`https://lumadata.org/ag`) is linked from a card on the
+  home page, the "What the County is doing for agriculture" section on the About page, and the footer of
+  every page. Mary Beth asked for it not to be in the top menu.
 - Never put email addresses other than mb@regenerativeeducationalliance.org on the site without asking.
 
 ## Ask Eric first

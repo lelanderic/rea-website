@@ -333,3 +333,18 @@ main{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/20
 .urgent .clip:hover .cap,.urgent .clip:focus-visible .cap{color:var(--ink);text-decoration:underline}
 @media (max-width:760px){.urgent .cols{grid-template-columns:1fr}.urgent .clip{max-width:300px;margin-inline:auto}}
 .sched .flyer{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.tracker{padding-top:clamp(8px,2vw,20px)}
+.tracker .welcome .cta{margin-top:20px}
+.county-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,540px);gap:clamp(32px,5vw,64px);align-items:center}
+.county .pile{position:relative;display:block;aspect-ratio:5/4}
+.county .pile .shot{position:absolute;width:80%;aspect-ratio:16/9;overflow:hidden;border:7px solid var(--paper);box-shadow:0 3px 14px rgba(0,0,0,.2);background:#fff;transition:transform .2s}
+.county .pile .shot img{width:100%;height:100%;object-fit:cover;object-position:left top}
+.county .pile .shot:nth-child(1){top:0;left:2%;transform:rotate(-4deg)}
+.county .pile .shot:nth-child(2){top:12%;left:19%;transform:rotate(3deg)}
+.county .pile .shot:nth-child(3){top:28%;left:0;transform:rotate(-1.5deg)}
+.county .pile .shot:nth-child(4){top:43%;left:16%;transform:rotate(1.5deg)}
+.county .pile:hover .shot:nth-child(4),.county .pile:focus-visible .shot:nth-child(4){transform:rotate(0) translateY(-4px)}
+@media (max-width:900px){.county-in{grid-template-columns:1fr}.county .pile{max-width:520px}}
+.county h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:12px}
+.county p{font-size:1.1rem}
+.county p+p{margin-top:14px}
