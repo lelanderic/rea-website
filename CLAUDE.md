@@ -144,7 +144,7 @@ another image: tell her to email the photo to Eric, and carry on with the rest o
 
 - Plain, natural wording. Sentence case for every heading and button. No all-caps labels, no tag
   pills, no decorative arrows.
-- The look is "snapshots": photos are shown as prints (paper border, soft shadow, a clear tilt of 2 degrees or more; text cards and boxes stay straight) on a
+- The look is "snapshots": photos are shown as prints (paper border, soft shadow, a clear tilt of 2 degrees or more; text cards and boxes stay straight, except the pinned What's new notes, which tilt 1.5 degrees like a bulletin board) on a
   faint paper texture. Tape and pins are used sparingly: taped prints and pinned "What's new" notes on
   the home page, the pinned notes on Updates, and little tape anywhere else (a matching pair, like the two cards on the Apply page,
   is fine; tape on one item of a pair and not the other is not).
