@@ -25,7 +25,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
 | Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
-| Sonoma County Agriculture Workplan Tracker: `https://lumadata.org/ag` | Home page card ("See the County's agriculture workplan"), About page "What the County is doing for agriculture" ("Open the tracker", plus four stacked tracker screenshots), and footer on every page |
+| Sonoma County Agriculture Workplan Tracker: `https://lumadata.org/ag` | Home page card ("See REA's tracker for the County's agriculture workplan"), About page "What the County is doing for agriculture" ("Open the tracker", plus four stacked tracker screenshots), and footer on every page |
 | Instagram: `https://www.instagram.com/rea_sonoma` | Videos page ("Follow @REA_Sonoma") and footer |
 | Statement on immigration raids (Instagram post): `https://www.instagram.com/p/DgJCd42Gy2t/` | Updates page, end of "REA stands with our immigrant neighbors" |
 | Phone numbers in that statement: Redwood Empire Food Bank 707-523-7903, proxy line 707-523-7905, Rapid Response hotline 707-800-4544 | Updates page, "Where to find help". Tappable on phones. Check they are still current from time to time. |
