@@ -25,7 +25,7 @@ Links, images and open items for the REA website. Working rules are in `CLAUDE.m
 | Scything giving: `https://www.zeffy.com/en-US/donation-form/petaluma-scything-partnership` | Scything card, "Help fund the program" |
 | Scything events: `https://deviledeggery.org/scythe` | Scything card, "Get invited to scything events" |
 | Film "From Farm to… Landfill?!": `https://www.youtube.com/watch?v=c8sZZ9QTQPg` | Zero Waste food recovery item on the Programs page, and the film item under "What's new" on the home and Updates pages |
-| Sonoma County Agriculture Workplan Tracker: `https://lumadata.org/ag` | Home page card ("See the County's agriculture workplan"), About page "What the County is doing for agriculture" ("Open the tracker"), and footer on every page |
+| Sonoma County Agriculture Workplan Tracker: `https://lumadata.org/ag` | Home page card ("See the County's agriculture workplan"), About page "What the County is doing for agriculture" ("Open the tracker", plus the tracker screenshot), and footer on every page |
 | Instagram: `https://www.instagram.com/rea_sonoma` | Videos page ("Follow @REA_Sonoma") and footer |
 | Statement on immigration raids (Instagram post): `https://www.instagram.com/p/DgJCd42Gy2t/` | Updates page, end of "REA stands with our immigrant neighbors" |
 | Phone numbers in that statement: Redwood Empire Food Bank 707-523-7903, proxy line 707-523-7905, Rapid Response hotline 707-800-4544 | Updates page, "Where to find help". Tappable on phones. Check they are still current from time to time. |
@@ -42,6 +42,7 @@ All images are already resized for the web (about 25 to 190 KB each). Keep file 
 |---|---|---|
 | holiday-giving-drive-flyer.jpg | Donate page, holiday giving drive (remove after Dec 31, 2026) | Holiday giving drive flyer: a teen in a gray hoodie holding the front hooves of a small white and black goat in a green pasture, with the words "Give the gift of regeneration" and "Scan to give" |
 | rooted-101-flyer.pdf | Programs page (under the schedule) and Apply page (next to the sign-up button): two-page Rooted 101 flyer to download. Replace it when the flyer changes. | (PDF, linked as "Download the Rooted 101 flyer (PDF)") |
+| ag-workplan-tracker.jpg | About page, "What the County is doing for agriculture", screenshot of the tracker linked to it | The Sonoma County Agriculture Workplan Tracker website, headed "The County declared an agricultural crisis and adopted a workplan. This site tracks it.", with counts of 28 workplan actions, 4 lead agencies and 16 actions REA reads as bearing on regenerative agriculture |
 | rea-logo.png | Header, footer, browser tab icon | REA logo |
 | home-hero-group.jpg | Home hero, social preview image | REA students and mentors standing together outdoors |
 | rooted-101-goat.jpg | Programs, Rooted 101 | A student smiling at a goat on a farm |
