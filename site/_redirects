@@ -9,3 +9,7 @@
 /whats-rea           /about/       301
 /whats-rea/*         /about/       301
 /wallys              /wally/       301
+
+# Short giving link for flyers and QR codes. 302 (temporary) so it can be pointed at a different form later.
+/give                https://www.zeffy.com/en-US/donation-form/indigenous-youth-programs   302
+/give/               https://www.zeffy.com/en-US/donation-form/indigenous-youth-programs   302
